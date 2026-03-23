@@ -8,6 +8,7 @@ Online=Verbose
 OnlineSession=Verbose
 OnlineGame=Verbose
 LogSteamCore=Verbose
+LogSteamCoreWeb=Verbose
 ```
 
 ## Finding Logs
