@@ -10,7 +10,11 @@ const config = {
   url: 'https://steamcore.eeldev.com',
   baseUrl: '/', 
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
   favicon: 'img/eeldev_icon.png',
   organizationName: 'eeldev-docs', // Usually your GitHub org/user name.
   projectName: 'doc.steamcore', // Usually your repo name.
@@ -30,12 +34,20 @@ const config = {
           //editUrl: 'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
         },
         
-        //blog: {
-        //  showReadingTime: true,
-        //  sortPosts: 'ascending'
-        //  // Please change this to your repo.
-          //editUrl: 'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
-        //},
+        blog: {
+          path: 'changelog',
+          routeBasePath: 'changelog',
+          blogTitle: 'SteamCore Changelog',
+          blogDescription: 'Release notes for SteamCore',
+          blogSidebarTitle: 'Recent releases',
+          showReadingTime: false,
+          onUntruncatedBlogPosts: 'ignore',
+          feedOptions: {
+            type: 'rss',
+            title: 'SteamCore Changelog',
+            description: 'Release notes for SteamCore',
+          },
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
@@ -71,7 +83,6 @@ const config = {
             label: 'Tutorial',
           },
           */
-          //{to: '/blog', label: 'Changelogs', position: 'left'},
           { href: 'https://eeldev.com', label: 'eeldev.com' },
           { href: 'https://www.unrealengine.com/marketplace/slug/5300c1dc33f74524bcad23bdeb9b2196', label: 'Unreal Marketplace' },
           { href: 'https://www.youtube.com/channel/UC6Rhr_F5BxwfTtcADVPUNYA', label: 'YouTube', position: 'right' },

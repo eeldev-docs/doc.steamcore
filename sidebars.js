@@ -31,13 +31,11 @@ const sidebars = {
       type: 'doc',
       id: 'faq'
     },
-    /*
     {
       type: 'link',
-      label: 'Plugin Updates',
-      href: 'http://changelogs.eeldev.com/',
+      label: 'Changelog',
+      href: '/changelog',
     },
-    */
     {
       type: 'link',
       label: 'eeldev.com',
