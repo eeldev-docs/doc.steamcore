@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>SteamCore Changelog</title>
+        <link>https://steamcore.eeldev.com/changelog</link>
+        <description>Release notes for SteamCore</description>
+        <lastBuildDate>Wed, 17 Jun 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <item>
+            <title><![CDATA[SteamCore 1.5.8]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-8</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-8</guid>
+            <pubDate>Wed, 17 Jun 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[WEB]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="web"><strong>WEB</strong><a href="https://steamcore.eeldev.com/changelog/1-5-8#web" class="hash-link" aria-label="Direct link to web" title="Direct link to web" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed a bug when generating Transaction Ids</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.7]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-7</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-7</guid>
+            <pubDate>Wed, 12 Nov 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcore.eeldev.com/changelog/1-5-7#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.7</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.6.6]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-6-6</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-6-6</guid>
+            <pubDate>Tue, 03 Jun 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcore.eeldev.com/changelog/1-5-6-6#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.6</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.0.6.2]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-0-6-2</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-0-6-2</guid>
+            <pubDate>Tue, 13 May 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[STEAM INPUT]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="steam-input"><strong>STEAM INPUT</strong><a href="https://steamcore.eeldev.com/changelog/1-0-6-2#steam-input" class="hash-link" aria-label="Direct link to steam-input" title="Direct link to steam-input" translate="no">​</a></h2>
+<ul>
+<li class="">Added function <strong>GetGlyphPNGForActionOrigin</strong></li>
+<li class="">Added function <strong>GetGlyphSVGForActionOrigin</strong></li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.6.5]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-6-5</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-6-5</guid>
+            <pubDate>Wed, 19 Mar 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[STEAM USER]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="steam-user"><strong>STEAM USER</strong><a href="https://steamcore.eeldev.com/changelog/1-5-6-5#steam-user" class="hash-link" aria-label="Direct link to steam-user" title="Direct link to steam-user" translate="no">​</a></h2>
+<ul>
+<li class="">Added the missing GetTicketForWebApiResponse_t delegate</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.6.4]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-6-4</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-6-4</guid>
+            <pubDate>Fri, 21 Feb 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[STEAM INPUT]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="steam-input">STEAM INPUT<a href="https://steamcore.eeldev.com/changelog/1-5-6-4#steam-input" class="hash-link" aria-label="Direct link to STEAM INPUT" title="Direct link to STEAM INPUT" translate="no">​</a></h2>
+<ul>
+<li class="">ESteamCoreInputActionOrigin enum has been removed and replaced with an Integer</li>
+<li class="">Added several functions to convert EInputActionOrigin to human readable string</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="https://steamcore.eeldev.com/assets/images/01-screenshot-2025-02-21-125407-2ac0ac04b74cf26cbfdad8efb5acc414.png" width="1323" height="838" class="img_ev3q"></p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.6.3]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-6-3</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-6-3</guid>
+            <pubDate>Tue, 11 Feb 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[INPUT]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="input"><strong>INPUT</strong><a href="https://steamcore.eeldev.com/changelog/1-5-6-3#input" class="hash-link" aria-label="Direct link to input" title="Direct link to input" translate="no">​</a></h2>
+<ul>
+<li class="">Updated vibration and haptic nodes to take in a higher value</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="https://steamcore.eeldev.com/assets/images/01-screenshot-2025-02-11-071956-8827139157bf15c503d789fdbf190289.png" width="1016" height="363" class="img_ev3q"></p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.6.1]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-6-1</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-6-1</guid>
+            <pubDate>Fri, 31 Jan 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[INPUT]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="input"><strong>INPUT</strong><a href="https://steamcore.eeldev.com/changelog/1-5-6-1#input" class="hash-link" aria-label="Direct link to input" title="Direct link to input" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed GetGlyphForActionOrigin not returning correct path</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.6.0]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-6-0</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-6-0</guid>
+            <pubDate>Tue, 28 Jan 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[SESSIONS]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sessions">SESSIONS<a href="https://steamcore.eeldev.com/changelog/1-5-6-0#sessions" class="hash-link" aria-label="Direct link to SESSIONS" title="Direct link to SESSIONS" translate="no">​</a></h2>
+<ul>
+<li class="">Added a workaround for <strong>Steam Sessions</strong> in Unreal Engine 5.5, this should only be used on <strong>5.5</strong> to bypass a sessions bug introduced by Epic in 5.5<br>
+<em>Thanks Okaghana on discord for providing this fix</em></li>
+</ul>
+<p><img decoding="async" loading="lazy" src="https://steamcore.eeldev.com/assets/images/01-screenshot-2025-01-28-093013-aa7f9b1b01b0597d499a2035f14b83f3.png" width="1829" height="641" class="img_ev3q"></p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.5.7]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-5-7</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-5-7</guid>
+            <pubDate>Tue, 12 Nov 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcore.eeldev.com/changelog/1-5-5-7#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.5</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.5.6]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-5-6</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-5-6</guid>
+            <pubDate>Mon, 08 Jul 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[APPS]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="apps"><strong>APPS</strong><a href="https://steamcore.eeldev.com/changelog/1-5-5-6#apps" class="hash-link" aria-label="Direct link to apps" title="Direct link to apps" translate="no">​</a></h2>
+<ul>
+<li class="">Added TimedTrialStatus_t callback</li>
+<li class="">Added NewUrlLaunchParameters_t callback</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcore.eeldev.com/changelog/1-5-5-6#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed compile errors in <strong>FModifyItemsItem</strong></li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.5.4]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-5-4</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-5-4</guid>
+            <pubDate>Tue, 25 Jun 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[APPS]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="apps"><strong>APPS</strong><a href="https://steamcore.eeldev.com/changelog/1-5-5-4#apps" class="hash-link" aria-label="Direct link to apps" title="Direct link to apps" translate="no">​</a></h2>
+<ul>
+<li class="">Added GetAuthTicketForWebApi function</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="web-apps"><strong>WEB APPS</strong><a href="https://steamcore.eeldev.com/changelog/1-5-5-4#web-apps" class="hash-link" aria-label="Direct link to web-apps" title="Direct link to web-apps" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed GetServersAtAddress not using the correct API</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.5.3]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-5-3</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-5-3</guid>
+            <pubDate>Tue, 23 Apr 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcore.eeldev.com/changelog/1-5-5-3#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.4</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.5.2]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-5-2</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-5-2</guid>
+            <pubDate>Mon, 04 Mar 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[WEB]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="web"><strong>WEB</strong><a href="https://steamcore.eeldev.com/changelog/1-5-5-2#web" class="hash-link" aria-label="Direct link to web" title="Direct link to web" translate="no">​</a></h2>
+<ul>
+<li class="">Updated SteamCore Web Module<br>
+<a href="https://eeldev.com/index.php/steamcore-web-1-5-3/" target="_blank" rel="noopener noreferrer" class="">https://eeldev.com/index.php/steamcore-web-1-5-3/</a></li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.5.1]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-5-1</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-5-1</guid>
+            <pubDate>Wed, 21 Feb 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[WEB]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="web">WEB<a href="https://steamcore.eeldev.com/changelog/1-5-5-1#web" class="hash-link" aria-label="Direct link to WEB" title="Direct link to WEB" translate="no">​</a></h2>
+<ul>
+<li class="">Updated WEB Module, see changelog here:</li>
+<li class=""><a href="https://eeldev.com/index.php/steamcore-web-1-5-2/" target="_blank" rel="noopener noreferrer" class="">https://eeldev.com/index.php/steamcore-web-1-5-2/</a></li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.5.0]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-5-0</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-5-0</guid>
+            <pubDate>Tue, 06 Feb 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[MATCHMAKING]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="matchmaking"><strong>MATCHMAKING</strong><a href="https://steamcore.eeldev.com/changelog/1-5-5-0#matchmaking" class="hash-link" aria-label="Direct link to matchmaking" title="Direct link to matchmaking" translate="no">​</a></h2>
+<ul>
+<li class="">Removed “<strong>Make Search Bool</strong>” utility function as it’s no longer used</li>
+<li class="">Updated <strong>UpdateSteamCoreSession</strong> to take in a FSteamSessionSetting instead of a search struct to be less confusing.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.4.8]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-4-8</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-4-8</guid>
+            <pubDate>Mon, 28 Aug 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[SESSIONS]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sessions"><strong>SESSIONS</strong><a href="https://steamcore.eeldev.com/changelog/1-5-4-8#sessions" class="hash-link" aria-label="Direct link to sessions" title="Direct link to sessions" translate="no">​</a></h2>
+<ul>
+<li class="">Removed bool session attribute type in favor of using integers</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ugc"><strong>UGC</strong><a href="https://steamcore.eeldev.com/changelog/1-5-4-8#ugc" class="hash-link" aria-label="Direct link to ugc" title="Direct link to ugc" translate="no">​</a></h2>
+<ul>
+<li class="">Added callback OnUserSubscribedItemsListChanged</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.4.6]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-4-6</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-4-6</guid>
+            <pubDate>Thu, 18 May 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[UGC]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ugc"><strong>UGC</strong><a href="https://steamcore.eeldev.com/changelog/1-5-4-6#ugc" class="hash-link" aria-label="Direct link to ugc" title="Direct link to ugc" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed CreateQueryAllUGCRequest function not returning a proper handle</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.4.5]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-4-5</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-4-5</guid>
+            <pubDate>Sun, 14 May 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcore.eeldev.com/changelog/1-5-4-5#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.2</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.4.3]]></title>
+            <link>https://steamcore.eeldev.com/changelog/1-5-4-3</link>
+            <guid>https://steamcore.eeldev.com/changelog/1-5-4-3</guid>
+            <pubDate>Thu, 06 Apr 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[WEB]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="web"><strong>WEB</strong><a href="https://steamcore.eeldev.com/changelog/1-5-4-3#web" class="hash-link" aria-label="Direct link to web" title="Direct link to web" translate="no">​</a></h2>
+<ul>
+<li class="">Updated “GetAppList” function to return an array of AppId/AppName</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="https://steamcore.eeldev.com/assets/images/01-screenshot-2023-04-04-233424-697092110f943c09eff5cb3d3e71335a.png" width="1158" height="503" class="img_ev3q"></p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>
