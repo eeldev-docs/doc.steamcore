@@ -48,6 +48,9 @@ const config = {
             description: 'Release notes for SteamCore',
           },
         },
+        googleTagManager: {
+          containerId: 'GTM-NDHBVLDJ',
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
